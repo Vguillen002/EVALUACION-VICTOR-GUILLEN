@@ -1,0 +1,142 @@
+<HTML>
+<HEAD>
+    <TITLE>Formulario de Solicitud de Credito - Actividad IV</TITLE>
+    <META CHARSET="UTF-8">
+    <BASEFONT SIZE="3">
+</HEAD>
+
+<BODY BGCOLOR="#181818" TEXT="#F0F0F0" LINK="#90E0EF" VLINK="#FFD166">
+
+    <MARQUEE BGCOLOR="#2B2D42" DIRECTION="RIGHT" SCROLLAMOUNT="4">
+        <FONT FACE="Arial" SIZE="3" COLOR="#E9C46A">
+            <B>Formulario de Captura de Datos de Clientes y Solicitud de Credito</B>
+        </FONT>
+    </MARQUEE>
+
+    <CENTER>
+        <FONT FACE="Arial" COLOR="#F4A261">
+            <H1>Solicitud de Credito de Cliente</H1>
+        </FONT>
+        <P>
+            <FONT FACE="Arial" SIZE="3">
+                <A HREF="index.html">Volver a la pagina principal (index.html)</A>
+            </FONT>
+        </P>
+    </CENTER>
+
+    <HR>
+
+    <CENTER>
+        <FORM ACTION="#" METHOD="POST" ONSUBMIT="alert('Solicitud enviada y validada correctamente.'); return false;">
+            <TABLE BORDER="1" CELLPADDING="10" CELLSPACING="0" BGCOLOR="#242424" WIDTH="70%">
+                <TR>
+                    <TD COLSPAN="2" BGCOLOR="#264653">
+                        <FONT FACE="Arial" SIZE="4" COLOR="#E9C46A"><B>Datos del Solicitante</B></FONT>
+                    </TD>
+                </TR>
+
+                <TR>
+                    <TD WIDTH="35%"><FONT FACE="Arial"><B>Nombre o Razon Social:</B></FONT></TD>
+                    <TD>
+                        <INPUT TYPE="TEXT" NAME="nombre" SIZE="35" PLACEHOLDER="Ej. Victor Guillen" REQUIRED MINLENGTH="3">
+                    </TD>
+                </TR>
+
+                <TR>
+                    <TD><FONT FACE="Arial"><B>Tipo de Documento:</B></FONT></TD>
+                    <TD>
+                        <SELECT NAME="tipo_doc" REQUIRED>
+                            <OPTION VALUE="">-- Seleccione --</OPTION>
+                            <OPTION VALUE="V">V - Cedula Venezolana</OPTION>
+                            <OPTION VALUE="E">E - Extranjero</OPTION>
+                            <OPTION VALUE="J">J - RIF Juridico</OPTION>
+                            <OPTION VALUE="G">G - RIF Gubernamental</OPTION>
+                        </SELECT>
+                    </TD>
+                </TR>
+
+                <TR>
+                    <TD><FONT FACE="Arial"><B>Numero de Cedula / RIF:</B></FONT></TD>
+                    <TD>
+                        <INPUT TYPE="TEXT" NAME="documento" SIZE="25" PLACEHOLDER="Solo numeros (6 a 10 digitos)" PATTERN="[0-9]{6,10}" TITLE="Ingrese entre 6 y 10 numeros" REQUIRED>
+                    </TD>
+                </TR>
+
+                <TR>
+                    <TD><FONT FACE="Arial"><B>Correo Electronico:</B></FONT></TD>
+                    <TD>
+                        <INPUT TYPE="EMAIL" NAME="correo" SIZE="35" PLACEHOLDER="correo@ejemplo.com" REQUIRED>
+                    </TD>
+                </TR>
+
+                <TR>
+                    <TD><FONT FACE="Arial"><B>Telefono de Contacto:</B></FONT></TD>
+                    <TD>
+                        <INPUT TYPE="TEL" NAME="telefono" SIZE="25" PLACEHOLDER="Ej. 04141234567" PATTERN="[0-9]{10,11}" TITLE="Ingrese 10 u 11 digitos numericos" REQUIRED>
+                    </TD>
+                </TR>
+
+                <TR>
+                    <TD COLSPAN="2" BGCOLOR="#264653">
+                        <FONT FACE="Arial" SIZE="4" COLOR="#E9C46A"><B>Detalles del Credito</B></FONT>
+                    </TD>
+                </TR>
+
+                <TR>
+                    <TD><FONT FACE="Arial"><B>Tipo de Credito:</B></FONT></TD>
+                    <TD>
+                        <SELECT NAME="tipo_credito" REQUIRED>
+                            <OPTION VALUE="">-- Seleccione una opcion --</OPTION>
+                            <OPTION VALUE="personal">Credito Personal</OPTION>
+                            <OPTION VALUE="comercial">Credito Comercial</OPTION>
+                            <OPTION VALUE="mercancia">Financiamiento de Mercancia</OPTION>
+                        </SELECT>
+                    </TD>
+                </TR>
+
+                <TR>
+                    <TD><FONT FACE="Arial"><B>Plazo de Pago:</B></FONT></TD>
+                    <TD>
+                        <SELECT NAME="plazo" REQUIRED>
+                            <OPTION VALUE="">-- Seleccione plazo --</OPTION>
+                            <OPTION VALUE="15">15 dias</OPTION>
+                            <OPTION VALUE="30">30 dias</OPTION>
+                            <OPTION VALUE="60">60 dias</OPTION>
+                            <OPTION VALUE="90">90 dias</OPTION>
+                        </SELECT>
+                    </TD>
+                </TR>
+
+                <TR>
+                    <TD><FONT FACE="Arial"><B>Monto Solicitado ($):</B></FONT></TD>
+                    <TD>
+                        <INPUT TYPE="NUMBER" NAME="monto" MIN="50" MAX="50000" STEP="10" PLACEHOLDER="Min 50 - Max 50000" REQUIRED>
+                    </TD>
+                </TR>
+
+                <TR>
+                    <TD><FONT FACE="Arial"><B>Observaciones:</B></FONT></TD>
+                    <TD>
+                        <TEXTAREA NAME="observaciones" ROWS="3" COLS="35" PLACEHOLDER="Datos adicionales o referencias..."></TEXTAREA>
+                    </TD>
+                </TR>
+
+                <TR>
+                    <TD COLSPAN="2" ALIGN="CENTER">
+                        <INPUT TYPE="SUBMIT" VALUE="Enviar Solicitud">
+                        &nbsp;&nbsp;
+                        <INPUT TYPE="RESET" VALUE="Limpiar Campos">
+                    </TD>
+                </TR>
+            </TABLE>
+        </FORM>
+    </CENTER>
+
+    <HR>
+
+    <P ALIGN="RIGHT">
+        <FONT FACE="Arial" SIZE="2" COLOR="#CCCCCC">Computacion III - Actividad IV</FONT>
+    </P>
+
+</BODY>
+</HTML>

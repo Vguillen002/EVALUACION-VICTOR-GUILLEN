@@ -1,0 +1,140 @@
+<HTML>
+<HEAD>
+    <TITLE>Portal Comercial y de Credito - Actividad III</TITLE>
+    <META CHARSET="UTF-8">
+    <BASEFONT SIZE="3">
+</HEAD>
+
+<BODY BGCOLOR="#181818" TEXT="#F0F0F0" LINK="#90E0EF" VLINK="#FFD166" ALINK="#F4A261">
+
+    <!-- ANCLA SUPERIOR PARA VOLVER ARRIBA -->
+    <A NAME="arriba"></A>
+
+    <!-- MARQUESINA DE BIENVENIDA -->
+    <MARQUEE BGCOLOR="#264653" DIRECTION="LEFT" SCROLLAMOUNT="5">
+        <FONT FACE="Arial" SIZE="3" COLOR="#E9C46A">
+            <B>Sistema de Gestion Comercial, Control Fiscal y Solicitud de Credito</B>
+        </FONT>
+    </MARQUEE>
+
+    <BR>
+
+    <CENTER>
+        <FONT FACE="Arial" COLOR="#F4A261">
+            <H1>Portal de Clientes y Credito Comercial</H1>
+        </FONT>
+        <FONT FACE="Arial" SIZE="3" COLOR="#CCCCCC">
+            <I>Navegacion por hipertextos, enlaces institucionales y acceso a formulario</I>
+        </FONT>
+    </CENTER>
+
+    <HR>
+
+    <!-- MENU DE NAVEGACION: ENLACES INTERNOS (ANCLAS) Y ENLACE LOCAL -->
+    <CENTER>
+        <FONT FACE="Arial" SIZE="3">
+            <B>
+                <A HREF="#inicio">Inicio</A> &nbsp;|&nbsp;
+                <A HREF="#requisitos">Requisitos</A> &nbsp;|&nbsp;
+                <A HREF="#fiscales">Portales Fiscales y Aduaneros</A> &nbsp;|&nbsp;
+                <A HREF="#marco">Vista en Frame</A> &nbsp;|&nbsp;
+                <A HREF="formulario.html"><FONT COLOR="#E9C46A">Ir al Formulario de Credito</FONT></A>
+            </B>
+        </FONT>
+    </CENTER>
+
+    <HR>
+
+    <!-- 1. ENLACE INTERNO: SECCION INICIO -->
+    <A NAME="inicio"></A>
+    <H2><FONT FACE="Arial" COLOR="#E9C46A">1. Presentacion y Enlace Local</FONT></H2>
+
+    <P ALIGN="JUSTIFY">
+        <FONT FACE="Arial" SIZE="3">
+            Este portal permite organizar la atencion a clientes y la recepcion de solicitudes de credito.
+            Desde aqui puedes moverte por las secciones de esta misma pagina usando <B>enlaces internos (anclas)</B>
+            o pasar directamente al modulo de registro mediante un <B>enlace local</B> hacia el archivo
+            <U>formulario.html</U>.
+        </FONT>
+    </P>
+
+    <P ALIGN="LEFT">
+        <FONT FACE="Arial" SIZE="3">
+            Acceso directo: <A HREF="formulario.html"><B>Abrir Formulario de Solicitud de Credito</B></A>
+        </FONT>
+    </P>
+
+    <HR>
+
+    <!-- 2. ENLACE INTERNO: REQUISITOS -->
+    <A NAME="requisitos"></A>
+    <H2><FONT FACE="Arial" COLOR="#E9C46A">2. Requisitos Basicos de Credito</FONT></H2>
+
+    <P ALIGN="LEFT">
+        <FONT FACE="Arial" SIZE="3">Antes de llenar el formulario de credito, ten a la mano:</FONT>
+    </P>
+
+    <UL>
+        <LI><FONT FACE="Arial" SIZE="3">Cedula de identidad o RIF vigente.</FONT></LI>
+        <LI><FONT FACE="Arial" SIZE="3">Correo electronico y telefono de contacto activo.</FONT></LI>
+        <LI><FONT FACE="Arial" SIZE="3">Monto estimado y tipo de credito requerido.</FONT></LI>
+    </UL>
+
+    <HR>
+
+    <!-- 3. ENLACES EXTERNOS A PORTALES FISCALES Y ADUANEROS -->
+    <A NAME="fiscales"></A>
+    <H2><FONT FACE="Arial" COLOR="#E9C46A">3. Portales Institucionales de Control Fiscal y Aduanero</FONT></H2>
+
+    <P ALIGN="LEFT">
+        <FONT FACE="Arial" SIZE="3">Enlaces externos hacia organismos oficiales de consulta tributaria, aduanera y financiera:</FONT>
+    </P>
+
+    <OL TYPE="1">
+        <LI>
+            <FONT FACE="Arial" SIZE="3">
+                <B>SENIAT</B> (Administracion Tributaria y Aduanera): 
+                <A HREF="http://declaraciones.seniat.gob.ve" TARGET="_blank">Portal Oficial del SENIAT</A>
+            </FONT>
+        </LI>
+        <LI>
+            <FONT FACE="Arial" SIZE="3">
+                <B>SUDEBAN</B> (Sector Bancario): 
+                <A HREF="https://www.sudeban.gob.ve" TARGET="_blank">Portal Oficial de SUDEBAN</A>
+            </FONT>
+        </LI>
+        <LI>
+            <FONT FACE="Arial" SIZE="3">
+                <B>Banco Central de Venezuela (BCV)</B>: 
+                <A HREF="https://www.bcv.org.ve" TARGET="_blank">Portal Oficial del BCV</A>
+            </FONT>
+        </LI>
+    </OL>
+
+    <HR>
+
+    <!-- 4. INTEGRACION DE FRAME -->
+    <A NAME="marco"></A>
+    <H2><FONT FACE="Arial" COLOR="#E9C46A">4. Integracion de Frame (Vista Previa del Formulario)</FONT></H2>
+
+    <P ALIGN="LEFT">
+        <FONT FACE="Arial" SIZE="3">Ejemplo de marco incrustado (<B>&lt;IFRAME&gt;</B>) mostrando el formulario dentro de la pagina:</FONT>
+    </P>
+
+    <CENTER>
+        <IFRAME SRC="formulario.html" WIDTH="90%" HEIGHT="450" FRAMEBORDER="2">
+            Tu navegador no soporta frames. Puedes abrir el <A HREF="formulario.html">formulario aqui</A>.
+        </IFRAME>
+    </CENTER>
+
+    <HR>
+
+    <!-- PIE DE PAGINA CON ANCLA PARA SUBIR -->
+    <P ALIGN="RIGHT">
+        <FONT FACE="Arial" SIZE="2" COLOR="#CCCCCC">
+            <A HREF="#arriba">Volver arriba</A> &nbsp;|&nbsp; Computacion III - Actividad III y IV
+        </FONT>
+    </P>
+
+</BODY>
+</HTML>
