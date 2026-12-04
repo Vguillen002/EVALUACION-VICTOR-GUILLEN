@@ -1,0 +1,124 @@
+<HTML>
+<HEAD>
+    <TITLE>Practica de Estilos y Multimedia</TITLE>
+    <META CHARSET="UTF-8">
+    <BASEFONT SIZE="3">
+</HEAD>
+
+<BODY BGCOLOR="#181818" TEXT="#F0F0F0">
+
+    <MARQUEE BGCOLOR="#264653" DIRECTION="LEFT" SCROLLAMOUNT="5">
+        <FONT FACE="Arial" SIZE="3" COLOR="#E9C46A">
+            <B>Pr&aacute;ctica de HTML: Formateo de texto, marquesinas e im&aacute;genes</B>
+        </FONT>
+    </MARQUEE>
+
+    <BR>
+
+    <CENTER>
+        <FONT FACE="Arial" COLOR="#F4A261">
+            <H1>Pr&aacute;ctica de Estilos y Multimedia</H1>
+        </FONT>
+        <FONT FACE="Arial" SIZE="3" COLOR="#CCCCCC">
+            <I>Ejercicios b&aacute;sicos de formato, movimiento e im&aacute;genes en HTML</I>
+        </FONT>
+    </CENTER>
+
+    <HR>
+
+    <H2><FONT COLOR="#E9C46A">1. Formateo de texto</FONT></H2>
+
+    <P ALIGN="JUSTIFY">
+        En esta primera parte pruebo distintos estilos b&aacute;sicos sobre el texto. Aqu&iacute; tenemos una palabra en 
+        <B>negrita</B>, otra en <I>cursiva</I>, otra <U>subrayada</U> y una frase con <STRONG>&eacute;nfasis fuerte</STRONG>. 
+        Tambi&eacute;n se pueden juntar etiquetas, por ejemplo <B><I>negrita y cursiva</I></B> al mismo tiempo.
+    </P>
+
+    <P ALIGN="LEFT">
+        Con la etiqueta <B>&lt;FONT&gt;</B> cambio el tipo de letra, el color y el tama&ntilde;o: 
+        <FONT FACE="Courier New" SIZE="2" COLOR="#90E0EF">tama&ntilde;o 2</FONT>, 
+        <FONT FACE="Arial" SIZE="4" COLOR="#FFD166">tama&ntilde;o 4</FONT> y 
+        <FONT FACE="Verdana" SIZE="5" COLOR="#F4A261">tama&ntilde;o 5</FONT>.
+    </P>
+
+    <HR>
+
+    <H2><FONT COLOR="#E9C46A">2. Marquesinas visuales</FONT></H2>
+
+    <P ALIGN="LEFT">
+        La etiqueta <B>&lt;MARQUEE&gt;</B> sirve para mover texto o elementos en pantalla. Abajo muestro dos ejemplos 
+        con diferente direcci&oacute;n y comportamiento.
+    </P>
+
+    <MARQUEE BEHAVIOR="ALTERNATE" BGCOLOR="#2B2D42" SCROLLAMOUNT="6">
+        <FONT FACE="Arial" SIZE="3" COLOR="#EDF2F4">
+            Texto rebotando de un lado a otro
+        </FONT>
+    </MARQUEE>
+
+    <BR><BR>
+
+    <MARQUEE DIRECTION="RIGHT" BGCOLOR="#1D3557" SCROLLAMOUNT="4">
+        <FONT FACE="Arial" SIZE="3" COLOR="#A8DADC">
+            Texto desplaz&aacute;ndose hacia la derecha
+        </FONT>
+    </MARQUEE>
+
+    <HR>
+
+    <H2><FONT COLOR="#E9C46A">3. Im&aacute;genes</FONT></H2>
+
+    <P ALIGN="JUSTIFY">
+        Para poner im&aacute;genes uso <B>&lt;IMG&gt;</B> indicando la ruta en <U>SRC</U>, el ancho y alto con <U>WIDTH</U> 
+        y <U>HEIGHT</U>, el marco con <U>BORDER</U> y el texto alternativo con <U>ALT</U>.
+    </P>
+
+    <CENTER>
+        <IMG SRC="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500" 
+             WIDTH="360" 
+             HEIGHT="220" 
+             BORDER="3" 
+             ALT="Imagen de circuitos">
+        <BR>
+        <FONT SIZE="2" COLOR="#BBBBBB"><I>Imagen 1: Ejemplo con borde y tama&ntilde;o definido</I></FONT>
+    </CENTER>
+
+    <BR>
+
+    <P ALIGN="LEFT">Tambi&eacute;n se pueden colocar varias im&aacute;genes dentro de una marquesina:</P>
+
+    <MARQUEE DIRECTION="LEFT" SCROLLAMOUNT="5" BGCOLOR="#222222">
+        <IMG SRC="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=300" WIDTH="180" HEIGHT="110" BORDER="2" ALT="Tierra">
+        &nbsp;&nbsp;
+        <IMG SRC="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=300" WIDTH="180" HEIGHT="110" BORDER="2" ALT="Tecnologia">
+        &nbsp;&nbsp;
+        <IMG SRC="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=300" WIDTH="180" HEIGHT="110" BORDER="2" ALT="Codigo">
+    </MARQUEE>
+
+    <HR>
+
+    <H2><FONT COLOR="#E9C46A">4. Resumen de etiquetas</FONT></H2>
+
+    <OL TYPE="1">
+        <LI>Texto y estilos:
+            <UL>
+                <LI>&lt;B&gt;, &lt;I&gt;, &lt;U&gt; y &lt;STRONG&gt;</LI>
+                <LI>&lt;FONT&gt; con FACE, SIZE y COLOR</LI>
+            </UL>
+        </LI>
+        <LI>Multimedia:
+            <UL>
+                <LI>&lt;MARQUEE&gt; con DIRECTION, BEHAVIOR y SCROLLAMOUNT</LI>
+                <LI>&lt;IMG&gt; con SRC, WIDTH, HEIGHT, BORDER y ALT</LI>
+            </UL>
+        </LI>
+    </OL>
+
+    <HR>
+
+    <P ALIGN="RIGHT">
+        <FONT SIZE="2" COLOR="#AAAAAA">Pr&aacute;ctica HTML</FONT>
+    </P>
+
+</BODY>
+</HTML>
