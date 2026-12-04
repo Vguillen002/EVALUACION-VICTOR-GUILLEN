@@ -1,4 +1,4 @@
-# Portafolio Web — Computación III (COM-2643 / Sec11)
+# Portafolio Web — Computación III (Victor Guillen)
 
 Este proyecto reúne las prácticas desarrolladas para el **3er Corte** de la asignatura, integrando navegación web, enlaces institucionales, marcos y un formulario interactivo para la captura de datos de clientes y solicitudes de crédito.
 
